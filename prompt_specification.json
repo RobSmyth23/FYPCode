@@ -1,0 +1,34 @@
+{
+  "purpose": "Prompt construction specification used by the Python demonstration application.",
+  "model_role": "Cybersecurity awareness scenario generator for a turn-based educational game.",
+  "input_fields": [
+    "player proficiency score",
+    "scenario category",
+    "derived difficulty",
+    "required flag count"
+  ],
+  "reference_data_file": "../data/sender_reference_data.json",
+  "required_scenario": "One fictional phishing email scenario.",
+  "sender_rules": [
+    "Use only complete sender records supplied in the reference data.",
+    "Do not invent, modify or combine sender names, email addresses or organisations.",
+    "A sender is trusted only when sender name, email address and organisation match the trusted record.",
+    "A sender is malicious only when sender details match the malicious record.",
+    "Do not treat the trusted email address as malicious.",
+    "If the malicious sender is used, explain that the unapproved domain is the reason it is malicious."
+  ],
+  "flag_rules": [
+    "Return exactly the required number of flags for the proficiency score.",
+    "Each flag must point to the exact email element containing the indicator.",
+    "Do not invent urgency, spelling mistakes, suspicious links or attachments.",
+    "Do not repeat the same indicator."
+  ],
+  "educational_explanation_requirements": [
+    "Explain what the suspicious feature is.",
+    "Identify exactly where it appears in the email.",
+    "Explain why it may indicate phishing.",
+    "Explain what the player should check or do to stay safe.",
+    "Make the overall summary and learning points specific to the scenario."
+  ],
+  "output_schema_file": "../schemas/cybersecurity_scenario.schema.json",
+ }

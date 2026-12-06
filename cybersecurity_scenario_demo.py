@@ -22,8 +22,8 @@ REFERENCE_DATA = {
     ],
     "maliciousSenders": [
         {
-            "senderName": "Devon Andrews",
-            "senderEmail": "alex.morgan232323Hulio@northstarry-security.example",
+            "senderName": "Alex Morgan",
+            "senderEmail": "alex.morgan@northstar-security.example",
             "organisation": "Northstar Services",
             "status": "malicious",
             "reason": "Impersonates a trusted organisation using an unapproved domain"

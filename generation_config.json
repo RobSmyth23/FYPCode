@@ -1,0 +1,43 @@
+{
+  "model": "qwen2.5:3b",
+  "ollama_generate_url": "http://localhost:11434/api/generate",
+  "temperature": 0.2,
+  "stream": false,
+  "response_format": "json",
+  "save_folder_relative_to_user_home": "Documents/College/FYP/QwenScenarios",
+  "supported_categories": [
+    "phishing_email"
+  ],
+  "proficiency_mapping": [
+    {
+      "minimum": 0,
+      "maximum": 39,
+      "difficulty": "easy",
+      "required_flags": 1
+    },
+    {
+      "minimum": 40,
+      "maximum": 59,
+      "difficulty": "easy",
+      "required_flags": 2
+    },
+    {
+      "minimum": 60,
+      "maximum": 74,
+      "difficulty": "medium",
+      "required_flags": 3
+    },
+    {
+      "minimum": 75,
+      "maximum": 89,
+      "difficulty": "hard",
+      "required_flags": 4
+    },
+    {
+      "minimum": 90,
+      "maximum": 100,
+      "difficulty": "hard",
+      "required_flags": 5
+    }
+  ]
+}

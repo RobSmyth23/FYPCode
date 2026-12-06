@@ -1,0 +1,200 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/cybersecurity-scenario.schema.json",
+  "title": "Cybersecurity Phishing Email Scenario",
+  "description": "JSON structure requested from Qwen by the demonstration application. The Python demo checks required top-level fields but does not execute this full JSON Schema validation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "scenarioId",
+    "title",
+    "difficulty",
+    "category",
+    "email",
+    "flags",
+    "playerObjectives",
+    "correctActions",
+    "explanation",
+    "rewards"
+  ],
+  "properties": {
+    "scenarioId": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": [
+        "easy",
+        "medium",
+        "hard"
+      ]
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "phishing_email"
+      ]
+    },
+    "email": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "senderName",
+        "senderEmail",
+        "subject",
+        "body",
+        "attachments"
+      ],
+      "properties": {
+        "senderName": {
+          "type": "string"
+        },
+        "senderEmail": {
+          "type": "string"
+        },
+        "subject": {
+          "type": "string"
+        },
+        "body": {
+          "type": "string"
+        },
+        "attachments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "type"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "pdf",
+                  "docx",
+                  "zip",
+                  "exe"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "flags": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "elementId",
+          "type",
+          "description",
+          "severity"
+        ],
+        "properties": {
+          "elementId": {
+            "type": "string",
+            "enum": [
+              "senderName",
+              "senderEmail",
+              "subject",
+              "body",
+              "attachments"
+            ]
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "suspicious_link",
+              "spoofed_sender",
+              "urgency",
+              "attachment",
+              "grammar"
+            ]
+          },
+          "description": {
+            "type": "string"
+          },
+          "severity": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4
+          }
+        }
+      }
+    },
+    "playerObjectives": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "description"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "correctActions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "report_phishing",
+          "delete_email",
+          "ignore_email"
+        ]
+      }
+    },
+    "explanation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "summary",
+        "learningPoints"
+      ],
+      "properties": {
+        "summary": {
+          "type": "string"
+        },
+        "learningPoints": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "rewards": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "xp",
+        "coins"
+      ],
+      "properties": {
+        "xp": {
+          "type": "integer"
+        },
+        "coins": {
+          "type": "integer"
+        }
+      }
+    }
+  }
+}

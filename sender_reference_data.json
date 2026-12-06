@@ -1,0 +1,84 @@
+{
+  "trustedSenders": [
+ {
+      "senderName": "Alex Morgan",
+      "senderEmail": "alex.morgan@northstar-example.com",
+      "organisation": "Northstar Services",
+      "status": "trusted"
+  },
+ {
+    "senderName": "Sarah Mitchell",
+    "senderEmail": "sarah.mitchell@greenfield-services.example",
+    "organisation": "Greenfield Services",
+    "status": "trusted"
+  },
+  {
+    "senderName": "Daniel Foster",
+    "senderEmail": "daniel.foster@westbridge-bank.example",
+    "organisation": "Westbridge Bank",
+    "status": "trusted"
+  },
+  {
+    "senderName": "Emily Carter",
+    "senderEmail": "emily.carter@northstar-health.example",
+    "organisation": "Northstar Health",
+    "status": "trusted"
+  },
+  {
+    "senderName": "James Wilson",
+    "senderEmail": "james.wilson@brightpath-education.example",
+    "organisation": "BrightPath Education",
+    "status": "trusted"
+  },
+  {
+    "senderName": "Olivia Bennett",
+    "senderEmail": "olivia.bennett@cloudline-support.example",
+    "organisation": "Cloudline Support",
+    "status": "trusted"
+  }
+  ],
+  "maliciousSenders": [
+    {
+      "senderName": "Alex Morgan",
+      "senderEmail": "alex.morgan@northstar-security.example",
+      "organisation": "Northstar Services",
+      "status": "malicious",
+      "reason": "Impersonates a trusted organisation using an unapproved domain"
+    },
+  {
+    "senderName": "Sarah Mitchell",
+    "senderEmail": "sarah.mitchell@greenfield-secure.example",
+    "organisation": "Greenfield Services",
+    "status": "malicious",
+    "reason": "Impersonates a trusted organisation using an unapproved domain"
+  },
+  {
+    "senderName": "Daniel Foster",
+    "senderEmail": "daniel.foster@westbridge-verify.example",
+    "organisation": "Westbridge Bank",
+    "status": "malicious",
+    "reason": "Uses a misleading domain to impersonate a trusted banking organisation"
+  },
+  {
+    "senderName": "Emily Carter",
+    "senderEmail": "emily.carter@northstar-account.example",
+    "organisation": "Northstar Health",
+    "status": "malicious",
+    "reason": "Uses an unauthorised email domain while impersonating a trusted organisation"
+  },
+  {
+    "senderName": "James Wilson",
+    "senderEmail": "james.wilson@brightpath-login.example",
+    "organisation": "BrightPath Education",
+    "status": "malicious",
+    "reason": "Uses a misleading login-related domain to impersonate a trusted organisation"
+  },
+  {
+    "senderName": "Olivia Bennett",
+    "senderEmail": "olivia.bennett@cloudline-security.example",
+    "organisation": "Cloudline Support",
+    "status": "malicious",
+    "reason": "Impersonates a trusted support organisation using an unapproved domain"
+  }
+  ]
+}
